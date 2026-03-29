@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Security Scan</title>
+<style>
+body {
+    background: black;
+    color: lime;
+    font-family: monospace;
+    text-align: left;
+    padding: 20px;
+}
+#output {
+    white-space: pre-line;
+    font-size: 16px;
+}
+</style>
+</head>
+<body>
+
+<h2>🔍 Running Security Scan...</h2>
+<div id="output"></div>
+
+<script>
+let text = [
+"Connecting to secure server...",
+"Scanning device...",
+"Checking passwords...",
+"Analyzing private data...",
+"Warning: Suspicious activity detected!",
+"Attempting recovery...",
+"ERROR: Access temporarily restricted!",
+"",
+"😄 Relax! This was just a prank!"
+];
+
+let i = 0;
+function typeLine() {
+    if (i < text.length) {
+        document.getElementById("output").innerHTML += text[i] + "\\n";
+        i++;
+        setTimeout(typeLine, 1000);
+    }
+}
+typeLine();
+</script>
+
+</body>
+  </html>
